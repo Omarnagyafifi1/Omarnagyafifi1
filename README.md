@@ -52,16 +52,16 @@ I'm a Computer Engineering graduate from Tanta University with an **Excellent wi
 ## 🚀 Featured Projects
 
 ### [DataPilot AI — Agentic Text-to-SQL Analyst](https://github.com/Omarnagyafifi1/datapilot-ai)
-A bilingual English/Arabic analyst that turns natural-language questions into SQL across **five database engines**. LangGraph agents generate, execute, repair, and retry queries; provider failover supports Azure OpenAI, Groq, Gemini, and OpenRouter. Includes guarded write queries with human approval, AI-generated insights and charts, and a FastAPI/React app deployed on Azure Container Apps with GitHub Actions CI/CD.
+A bilingual English/Arabic analyst that turns natural-language questions into SQL across **five database engines**. LangGraph agents generate, execute, repair, and retry queries; provider failover supports Azure OpenAI, Groq, Gemini, and OpenRouter. Includes human approval and SQL injection guards for write queries, AI-generated visualizations and insights, and a FastAPI/React app deployed on Azure Container Apps with GitHub Actions CI/CD.
 
 **Python · LangGraph · FastAPI · React · Azure Container Apps · CI/CD**
 
 ### Hakeem — AI-Powered Healthcare Platform
-Graduation project connecting patients and doctors through digital care and AI-assisted support. I contributed to the LangGraph/FastAPI triage assistant for symptom intake, patient-context retrieval, risk classification, specialty recommendations, and preliminary reports. I also contributed to the appointment assistant for doctor and schedule search, booking, rescheduling, and cancellation with confirmation before write actions.
+Graduation project connecting patients and doctors through digital care and AI-assisted support. I contributed to the LangGraph/FastAPI triage assistant for symptom intake, patient-context retrieval, risk classification, specialty recommendations, and preliminary reports. I also contributed to the appointment assistant for doctor and schedule search, booking, rescheduling, and cancellation with confirmation before write actions. The wider platform also covers doctor and clinic management, appointment scheduling, online consultations, digital records, e-prescriptions, and payments.
 
 **Project links:** [AI Agent](https://github.com/Hakeem-org/Ai-Agent) · [Booking Agent](https://github.com/Hakeem-org/Booking-Agent)
 
-**Python · FastAPI · LangGraph · MCP · React · .NET 8 · SQL Server · Docker**
+**Python · FastAPI · LangGraph · MCP · React · .NET 8 · EF Core · SignalR · SQL Server · Clean Architecture · CQRS · Docker · Cloud deployment**
 
 ### [Medical RAG Question-Answering Chatbot](https://github.com/Omarnagyafifi1/EnglishMedicalChatbot)
 A medical Q&A app using Pinecone semantic retrieval, **all-MiniLM-L6-v2** embeddings, and Groq LLaMA 3.3 for grounded answers. Delivered through a Flask interface backed by an API, with relevance and faithfulness evaluation.
@@ -75,8 +75,8 @@ An end-to-end housing-price predictor trained on **20,640 records and 12 feature
 
 ## 💼 Experience
 
-- **DataOps Intern — NTI HireReady, Giza** · Oct 2026–Present — Build Python/SQL ETL workflows, automate cleaning and validation, monitor pipelines, and design database structures and data models as part of a 120-hour, four-month industry-aligned program.
-- **Machine Learning Trainee — DEPI, Microsoft Track** · Nov 2025–Jul 2026 — Completed the Microsoft-sponsored track, applying ML algorithms, preprocessing, feature engineering, and model evaluation.
+- **DataOps Intern — NTI HireReady, Giza** · Oct 2026–Present — Build Python/SQL ETL workflows; automate cleaning and validation; schedule, monitor, and troubleshoot pipelines; and design database structures and data models as part of a 120-hour, four-month industry-aligned program.
+- **Machine Learning Trainee — DEPI, Microsoft Track** · Nov 2025–Jul 2026 — Completed the Microsoft-sponsored track within DEPI’s national program, applying ML algorithms, preprocessing, feature engineering, and model evaluation.
 - **Machine Learning Trainee — Creativa Innovation Hub, Mansoura** · Aug 2025–Sep 2025 — Trained classification and regression models; applied EDA, feature engineering, cross-validation, and hyperparameter tuning.
 
 ## 🎓 Education & More
