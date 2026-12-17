@@ -18,13 +18,29 @@ I'm a Computer Engineering graduate from Tanta University (**Excellent with Hono
 
 ## Selected work
 
-| Project | What it does | Built with |
-|:--|:--|:--|
-| [DataPilot AI](https://github.com/Omarnagyafifi1/datapilot-ai) | Bilingual agentic text-to-SQL analyst across five database engines, with query repair, provider failover, human approval, and write-query safeguards. Deployed on Azure Container Apps. | Python · LangGraph · FastAPI · React · Azure |
-| [Hakeem](https://github.com/Hakeem-org/Ai-Agent) | Healthcare graduation project. I contributed to the triage and booking agents for patient context, risk classification, specialty recommendations, appointment search, and confirmed booking actions. | Python · FastAPI · LangGraph · MCP |
-| [English Medical Chatbot](https://github.com/Omarnagyafifi1/EnglishMedicalChatbot) | Medical question-answering with semantic retrieval and grounded LLM responses, plus relevance and faithfulness evaluation. | Python · RAG · Pinecone · Flask |
-| [HousePrice AI](https://github.com/Omarnagyafifi1/HousePriceAI) | End-to-end housing-price prediction trained on 20,640 records, served through a Flask API and Next.js app. | Python · XGBoost · Flask · Next.js |
+### 01 · [DataPilot AI](https://github.com/Omarnagyafifi1/datapilot-ai)
 
+A bilingual agentic text-to-SQL analyst across five database engines, with query repair, provider failover, human approval, and write-query safeguards. Deployed on Azure Container Apps.
+
+**Python · LangGraph · FastAPI · React · Azure**
+
+### 02 · [Hakeem](https://github.com/Hakeem-org/Ai-Agent)
+
+Healthcare graduation project. I contributed to the triage and booking agents for patient context, risk classification, specialty recommendations, appointment search, and confirmed booking actions.
+
+**Python · FastAPI · LangGraph · MCP** · [Booking Agent](https://github.com/Hakeem-org/Booking-Agent)
+
+### 03 · [English Medical Chatbot](https://github.com/Omarnagyafifi1/EnglishMedicalChatbot)
+
+Medical question-answering with semantic retrieval and grounded LLM responses, plus relevance and faithfulness evaluation.
+
+**Python · RAG · Pinecone · Flask**
+
+### 04 · [HousePrice AI](https://github.com/Omarnagyafifi1/HousePriceAI)
+
+End-to-end housing-price prediction trained on 20,640 records, served through a Flask API and Next.js app.
+
+**Python · XGBoost · Flask · Next.js**
 ## How I work
 
 <p align="center">
