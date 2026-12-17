@@ -4,7 +4,7 @@
 
 # Omar Nagy Afifi
 
-**Junior Data Engineer · DataOps Intern · AI Projects**
+**Junior Data Engineer · DataOps Intern · AI Application Builder**
 
 <a href="https://www.linkedin.com/in/omarnagyafifi"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect with Omar on LinkedIn" /></a>
 <a href="mailto:nagyomar688@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Omar" /></a>
@@ -75,17 +75,13 @@ An end-to-end housing-price predictor trained on **20,640 records and 12 feature
 
 ## 💼 Experience
 
-- **DataOps Intern — NTI HireReady, Giza** · Oct 2026–Present
-  Build Python/SQL ETL workflows, automate cleaning and validation, monitor pipelines, and design database structures and data models as part of a 120-hour, four-month industry-aligned program.
-- **Machine Learning Trainee — DEPI, Microsoft Track** · Nov 2025–Jul 2026
-  Completed the Microsoft-sponsored track, applying ML algorithms, preprocessing, feature engineering, and model evaluation.
-- **Machine Learning Trainee — Creativa Innovation Hub, Mansoura** · Aug 2025–Sep 2025
-  Trained classification and regression models; applied EDA, feature engineering, cross-validation, and hyperparameter tuning.
+- **DataOps Intern — NTI HireReady, Giza** · Oct 2026–Present — Build Python/SQL ETL workflows, automate cleaning and validation, monitor pipelines, and design database structures and data models as part of a 120-hour, four-month industry-aligned program.
+- **Machine Learning Trainee — DEPI, Microsoft Track** · Nov 2025–Jul 2026 — Completed the Microsoft-sponsored track, applying ML algorithms, preprocessing, feature engineering, and model evaluation.
+- **Machine Learning Trainee — Creativa Innovation Hub, Mansoura** · Aug 2025–Sep 2025 — Trained classification and regression models; applied EDA, feature engineering, cross-validation, and hyperparameter tuning.
 
 ## 🎓 Education & More
 
-- **B.Sc. Computer Engineering and Automatic Control** — Tanta University, 2026
-  **Excellent with Honors**
+- **B.Sc. Computer Engineering and Automatic Control** — Tanta University, 2026 — **Excellent with Honors**
 - **Programming Fundamentals Diploma** — Route IT Training Center
 - **Languages:** Arabic (Native) · English (Pre-Intermediate)
 - **Military status:** Exempted
