@@ -1,8 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:16171B,100:713718&height=220&section=header&text=OMAR%20NAGY%20AFIFI&fontSize=44&fontColor=FFF7ED&animation=twinkling&fontAlignY=38&desc=DATA%20ENGINEERING%20%7C%20DATAOPS%20%7C%20APPLIED%20AI&descSize=16&descAlignY=60" width="100%" alt="Animated header: Omar Nagy Afifi, Data Engineering, DataOps, and Applied AI" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:16171B,100:713718&height=220&section=header&text=MAKE%20DATA%20USEFUL&fontSize=44&fontColor=FFF7ED&animation=twinkling&fontAlignY=38&desc=DATA%20ENGINEERING%20%7C%20DATAOPS%20%7C%20APPLIED%20AI&descSize=16&descAlignY=60" width="100%" alt="Animated header: Omar Nagy Afifi, Data Engineering, DataOps, and Applied AI" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=FF9B54&center=true&vCenter=true&width=800&lines=Reliable+data+pipelines;Practical+AI+products;Python+%7C+SQL+%7C+LangGraph" alt="Reliable data pipelines, practical AI products, Python, SQL, and LangGraph" />
+<h1>Omar Nagy Afifi</h1>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&pause=1200&color=FF9B54&center=true&vCenter=true&width=600&lines=Reliable+data+pipelines;Practical+AI+products;Python+%7C+SQL+%7C+LangGraph" alt="Reliable data pipelines, practical AI products, Python, SQL, and LangGraph" />
 
 **I build dependable data workflows and focused AI tools that solve real problems.**
 
