@@ -1,10 +1,8 @@
 <div align="center">
 
-# Omar Nagy Afifi
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:16171B,100:713718&height=220&section=header&text=OMAR%20NAGY%20AFIFI&fontSize=44&fontColor=FFF7ED&animation=twinkling&fontAlignY=38&desc=DATA%20ENGINEERING%20%7C%20DATAOPS%20%7C%20APPLIED%20AI&descSize=16&descAlignY=60" width="100%" alt="Animated header: Omar Nagy Afifi, Data Engineering, DataOps, and Applied AI" />
 
-**DATA ENGINEERING · DATAOPS · APPLIED AI**
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1400&color=FF9B54&center=true&vCenter=true&width=760&lines=Reliable+data+pipelines;Practical+AI+products;Python+%7C+SQL+%7C+LangGraph" alt="Reliable data pipelines and practical AI products" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=FF9B54&center=true&vCenter=true&width=800&lines=Reliable+data+pipelines;Practical+AI+products;Python+%7C+SQL+%7C+LangGraph" alt="Reliable data pipelines, practical AI products, Python, SQL, and LangGraph" />
 
 **I build dependable data workflows and focused AI tools that solve real problems.**
 
@@ -13,7 +11,6 @@
 </div>
 
 ---
-
 ## A few things I've built
 
 <p align="center">
@@ -101,5 +98,8 @@ Interested in data platforms, analytics, machine learning, retrieval-augmented g
 </p>
 
 <div align="center">
+<p align="center">
+  <img width="240" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Animated developer coding at a computer" />
+</p>
   <sub>Building in Python · Learning every day · Open to good data problems</sub>
 </div>
