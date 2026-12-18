@@ -17,7 +17,7 @@
 
 <p align="center">
   <strong>5 database engines</strong> in DataPilot AI &nbsp;·&nbsp;
-  <strong>Assistant Agent + DockerAgent</strong> in Hakeem &nbsp;·&nbsp;
+  <strong>Assistant Agent + DoctorAgent</strong> in Hakeem &nbsp;·&nbsp;
   <strong>20,640 records</strong> in HousePrice AI
 </p>
 
@@ -29,7 +29,7 @@ A bilingual English/Arabic text-to-SQL analyst. LangGraph agents generate, run, 
 
 ### 02 / Hakeem
 
-I contributed to Hakeem's **Assistant Agent (Patient Agent)** and **DockerAgent** as part of the healthcare graduation project.
+I contributed to Hakeem's **Assistant Agent (Patient Agent)** and **DoctorAgent** as part of the healthcare graduation project.
 
 [AI Agent repository](https://github.com/Hakeem-org/Ai-Agent)
 
